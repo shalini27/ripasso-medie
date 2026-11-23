@@ -1,6 +1,5 @@
 # --- PRIVACY: nothing in sources/ ever leaves this machine ---
 sources/*
-!sources/README.md
 
 # Belt and braces: no scans/screenshots/PDFs anywhere, except site images
 *.png
@@ -22,4 +21,3 @@ Thumbs.db
 CLAUDE.md
 DESIGN.md
 tools/
-sources/README.md

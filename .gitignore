@@ -17,3 +17,7 @@ sources/*
 Thumbs.db
 *.swp
 .vscode/
+
+# Note di lavoro locali: non si pubblicano
+CLAUDE.md
+DESIGN.md

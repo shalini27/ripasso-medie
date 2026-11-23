@@ -11,7 +11,7 @@ Ogni argomento è una pagina: si apre nel browser, funziona su telefono,
 tablet e computer, e si può rifare quante volte si vuole. Le domande cambiano
 ordine a ogni tentativo.
 
-Il sito è un progetto personale, al momento pensato per la seconda media.
+Il sito è un progetto personale.
 Non raccoglie né contiene dati personali. Non è un servizio e può contenere
 errori: se ne trovi uno, segnalalo.
 

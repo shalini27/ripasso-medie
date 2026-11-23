@@ -21,3 +21,5 @@ Thumbs.db
 # Note di lavoro locali: non si pubblicano
 CLAUDE.md
 DESIGN.md
+tools/
+sources/README.md

@@ -9,6 +9,7 @@ window.MATERIE = [
   ["scienze","Scienze"],["arte","Storia dell'arte"],["inglese","Inglese"],["francese","Francese"],["musica","Musica"],["tecnologia","Tecnologia"]
 ];
 window.RIPASSO = [
+  {file:"tecnologia-metalli-plastica.html", titolo:"I metalli e le materie plastiche", materia:"tecnologia", classe:"2ª", argomento:"proprietà e leghe · rame, alluminio, acciaio e altoforno · polimeri, polistirolo, lavorazioni della plastica, riciclo e ambiente · 15 passi con verifica simulata", tipo:"guida"},
   {file:"francese-unite5-famille.html", titolo:"Unité 5: la famiglia, gli animali, il carattere e le professioni", materia:"francese", classe:"2ª", argomento:"albero genealogico · femminile (bavard → bavarde) · aggettivi possessivi · pas de · faire · 12 passi con verifica simulata", tipo:"guida"},
   {file:"storia-europa-dei-re-stati-regionali.html", titolo:"L'Europa dei re e l'Italia degli Stati regionali", materia:"storia", classe:"2ª", argomento:"capitoli 14–15 · monarchie nazionali, guerra dei cent'anni, Spagna e Portogallo, imperi; signorie, Milano, Venezia, Firenze, Stato della Chiesa, Napoli, Carlo VIII · 12 passi con verifica simulata", tipo:"guida"},
   {file:"geografia-germania-svizzera-austria.html", titolo:"Germania, Svizzera e Austria", materia:"geografia", classe:"2ª", argomento:"territorio, clima, economia, città, storia e cultura dei tre paesi · 13 passi con verifica simulata", tipo:"guida"},

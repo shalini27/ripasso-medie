@@ -1,14 +1,15 @@
 /* Elenco di tutte le pagine pubblicate. Una riga per quiz/guida.
-   materia: italiano | storia | geografia | matematica | scienze | arte | inglese | francese | musica | tecnologia | altro
+   materia: italiano | storia | geografia | matematica | scienze | arte | inglese | francese | musica | tecnologia | motoria | altro
    ordine:  la prima riga è la più recente (aggiungi in cima). Niente date.
    argomento: breve etichetta opzionale (es. "capitolo 3")
    data:    opzionale, solo se fornita (AAAA-MM-GG): mostra "verifica 12 nov"
    tipo:    "quiz" | "guida" | "quiz+guida"      domande: numero (solo per i quiz) */
 window.MATERIE = [
   ["italiano","Italiano"],["storia","Storia"],["geografia","Geografia"],["matematica","Matematica"],
-  ["scienze","Scienze"],["arte","Storia dell'arte"],["inglese","Inglese"],["francese","Francese"],["musica","Musica"],["tecnologia","Tecnologia"]
+  ["scienze","Scienze"],["arte","Storia dell'arte"],["inglese","Inglese"],["francese","Francese"],["musica","Musica"],["tecnologia","Tecnologia"],["motoria","Educazione fisica"]
 ];
 window.RIPASSO = [
+  {file:"motoria-mobilita.html", titolo:"La mobilità articolare", materia:"motoria", classe:"2ª", argomento:"che cos'è e da che cosa dipende · passiva e attiva · stretching statico, dinamico e PNF con fasi e tempi · regole di sicurezza, esercizi, muscoli e test · 14 passi con verifica simulata e verifica in stile classe", tipo:"guida"},
   {file:"tecnologia-metalli-plastica.html", titolo:"I metalli e le materie plastiche", materia:"tecnologia", classe:"2ª", argomento:"proprietà e leghe · rame, alluminio, acciaio e altoforno · polimeri, polistirolo, lavorazioni della plastica, riciclo e ambiente · 16 passi con verifica simulata e verifica in stile classe", tipo:"guida"},
   {file:"francese-unite5-famille.html", titolo:"Unité 5: la famiglia, gli animali, il carattere e le professioni", materia:"francese", classe:"2ª", argomento:"albero genealogico · femminile (bavard → bavarde) · aggettivi possessivi · pas de · faire · 12 passi con verifica simulata", tipo:"guida"},
   {file:"storia-europa-dei-re-stati-regionali.html", titolo:"L'Europa dei re e l'Italia degli Stati regionali", materia:"storia", classe:"2ª", argomento:"capitoli 14–15 · monarchie nazionali, guerra dei cent'anni, Spagna e Portogallo, imperi; signorie, Milano, Venezia, Firenze, Stato della Chiesa, Napoli, Carlo VIII · 12 passi con verifica simulata", tipo:"guida"},

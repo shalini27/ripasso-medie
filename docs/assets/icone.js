@@ -11,6 +11,7 @@ window.ICONE = {
   francese: '<path d="M4 5h16v10H10l-5 4v-4H4z"/><path d="M9.3 5v10M14.7 5v10"/>',
   musica: '<path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
   tecnologia: '<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 7V4M14 7V4M10 20v-3M14 20v-3M7 10H4M7 14H4M20 10h-3M20 14h-3"/>',
+  motoria: '<circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v6"/><path d="M12 8.5l-4 3M12 8.5l4-3.5"/><path d="M12 13l-3 7M12 13l4 3 1 4"/><path d="M3 21h18"/>',
   altro: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14M12 17h.01"/>'
 };
 window.icona = id => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONE[id] || ICONE.altro}</svg>`;
@@ -29,6 +30,7 @@ window.ILLU = {
   francese: `<path d="M12 22h60a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H40l-16 14V64H20a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8z"/><path class="t" d="M48 60h56a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8h-4v14l-18-14H56a8 8 0 0 1-8-8z"/><path class="l" d="M34 26v34M58 26v34"/>`,
   musica: `<path class="l" d="M10 36h100M10 48h100M10 60h100M10 72h100M10 84h100"/><path class="s" d="M46 78V26M84 70V18"/><path d="M46 26l38-8v12l-38 8z"/><ellipse class="t" cx="36" cy="78" rx="12" ry="9"/><ellipse class="t" cx="74" cy="70" rx="12" ry="9"/><ellipse cx="36" cy="78" rx="12" ry="9" fill="none" stroke="currentColor" stroke-width="4"/><ellipse cx="74" cy="70" rx="12" ry="9" fill="none" stroke="currentColor" stroke-width="4"/>`,
   tecnologia: `<path class="t" d="M20 40h60v44H20z"/><path d="M10 84h80v8H10z"/><path d="M28 50h44v26H28z" class="l"/><circle cx="92" cy="40" r="20"/><circle class="t" cx="92" cy="40" r="9"/><path d="M90 12h4v10h-4zM90 58h4v10h-4zM64 38h10v4H64zM110 38h10v4h-10zM72 20l3-3 7 7-3 3zM104 56l3-3 7 7-3 3zM72 60l-3-3 7-7 3 3zM104 24l-3-3 7-7 3 3z"/>`,
+  motoria: `<path class="t" d="M8 96h104v10H8z"/><circle cx="66" cy="22" r="10"/><path d="M60 34h12l6 30-8 2-4-14-6 0z"/><path d="M62 34l-14 10-10 18 8 4 8-14 8-6z"/><path d="M72 34l10-18 8 4-10 20-8 0z"/><path class="t" d="M62 64l-22 12-10 20h12l6-14 16-8z"/><path class="t" d="M70 64l12 10 14 22h-12l-10-16-8-6z"/>`,
   altro: `<circle class="t" cx="60" cy="60" r="44"/><path d="M48 48a12 12 0 1 1 18 10c-4 3-6 5-6 10v4h-8v-6c0-8 4-11 8-14a5 5 0 1 0-5-6z"/><circle cx="56" cy="86" r="5"/>`
 };
 window.illu = id => `<svg viewBox="0 0 120 120" aria-hidden="true"><g fill="currentColor">${ILLU[id] || ILLU.altro}</g></svg>`;

@@ -6,7 +6,7 @@
    tipo:    "quiz" | "guida" | "quiz+guida"      domande: numero (solo per i quiz) */
 window.MATERIE = [
   ["italiano","Italiano"],["storia","Storia"],["geografia","Geografia"],["matematica","Matematica"],
-  ["scienze","Scienze"],["arte","Storia dell'arte"],["inglese","Inglese"],["francese","Francese"],["musica","Musica"],["tecnologia","Tecnologia"],["motoria","Educazione fisica"]
+  ["scienze","Scienze"],["arte","Storia dell'arte"],["inglese","Inglese"],["francese","Francese"],["musica","Musica"],["tecnologia","Tecnologia"],["motoria","Educazione motoria"]
 ];
 window.RIPASSO = [
   {file:"motoria-mobilita.html", titolo:"La mobilità articolare", materia:"motoria", classe:"2ª", argomento:"che cos'è e da che cosa dipende · passiva e attiva · stretching statico, dinamico e PNF con fasi e tempi · regole di sicurezza, esercizi, muscoli e test · 14 passi con verifica simulata e verifica in stile classe", tipo:"guida"},

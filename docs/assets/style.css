@@ -52,7 +52,7 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--body);
   padding-left:var(--gutter);padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:0 64px}
-main{max-width:var(--w);margin:0 auto}
+main{max-width:var(--w);margin:0 auto;overflow-x:clip} /* clip (non hidden: lo sticky continua a funzionare): se qualcosa sporge di lato anche per un istante, Chrome Android non allarga e rimpicciolisce la pagina */
 a{color:inherit}
 h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;text-wrap:balance;margin:0}
 h1{font-size:clamp(32px,6vw,48px);line-height:1.05}

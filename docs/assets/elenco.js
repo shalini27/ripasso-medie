@@ -9,6 +9,7 @@ window.MATERIE = [
   ["scienze","Scienze"],["arte","Storia dell'arte"],["inglese","Inglese"],["francese","Francese"],["musica","Musica"],["tecnologia","Tecnologia"],["motoria","Educazione motoria"]
 ];
 window.RIPASSO = [
+  {file:"inglese-directions.html", titolo:"Asking for and giving directions", materia:"inglese", classe:"2ª", argomento:"posti della città e negozi · preposizioni di luogo · go e turn · chiedere la strada · ascolti con domande (dialoghi, percorsi sulla carta) · role-play con registrazione · voci inglesi · 9 passi con verifica simulata", tipo:"guida"},
   {file:"motoria-mobilita.html", titolo:"La mobilità articolare", materia:"motoria", classe:"2ª", argomento:"che cos'è e da che cosa dipende · passiva e attiva · stretching statico, dinamico e PNF con fasi e tempi · regole di sicurezza, esercizi, muscoli e test · 14 passi con verifica simulata e verifica in stile classe", tipo:"guida"},
   {file:"tecnologia-metalli-plastica.html", titolo:"I metalli e le materie plastiche", materia:"tecnologia", classe:"2ª", argomento:"proprietà e leghe · rame, alluminio, acciaio e altoforno · polimeri, polistirolo, lavorazioni della plastica, riciclo e ambiente · 16 passi con verifica simulata e verifica in stile classe", tipo:"guida"},
   {file:"francese-unite5-famille.html", titolo:"Unité 5: la famiglia, gli animali, il carattere e le professioni", materia:"francese", classe:"2ª", argomento:"albero genealogico · femminile (bavard → bavarde) · aggettivi possessivi · pas de · faire · 12 passi con verifica simulata", tipo:"guida"},
